@@ -1,0 +1,13 @@
+@page{margin:16mm}
+@media print{
+.head,footer,.back,.action,.hero img,.hero:after,.cues label,.other{display:none!important}
+html,body,.study,.hero{background:white!important;color:black!important}
+.wrap{width:100%!important}
+.hero{min-height:0!important;padding:0!important}.heroText,.split,.pad,.bioIntro{padding:14pt 0!important}
+.tag,.question{color:black!important}
+h1{font-size:35pt!important}h3,.lede{font-size:16pt!important}
+body,.notes,.ref,.links,.ext{font-size:10.5pt!important}
+.split,.cue{display:block!important}.cue{padding:10pt 0!important}
+article,.cue{break-inside:avoid}.quote,.notes p{min-height:0!important}.quote:before,.quote:after{display:none}
+.quote span{font-size:14pt}.label{margin-bottom:8pt}.bioIntro h1{margin:0!important}
+}
